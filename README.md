@@ -4,15 +4,9 @@
 - **Polly** resilience layer that withstands those breakages.
 - Live dashboard where it all shows up in real time.
 
-**Stack:** ASP.NET Core (.NET 10) + Polly 8 + SignalR + a static Bootstrap dashboard (no Node, just CDN).
-
 <img src="images/for-github.png" alt="ASP.NET Polly Lab Screenshot" width="838" />
 
 ## How to trigger the stress
-
-```bash
-dotnet run
-```
 
 - **Slowness:** Latency → 1500 ms → timeouts and retries.
 - **Failures:** Failure rate → 100% → retries, then a red OPEN.
